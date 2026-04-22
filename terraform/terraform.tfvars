@@ -1,0 +1,6 @@
+aws_region           = "us-east-1"
+project_name         = "hpk-receipt-processing"
+environment          = "dev"
+dynamodb_table_name  = "Receipts"
+ses_sender_email     = "aws.acc.hema@gmail.com"
+ses_recipient_email  = "hpkdevlogs@gmail.com"
